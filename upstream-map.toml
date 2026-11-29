@@ -1,0 +1,16 @@
+[metadata]
+schema = "tier0.upstream-map.v1"
+org = "noesis-atelier"
+overlay = "illustration-learning"
+
+[upstreams]
+openpencil = { repo = "https://github.com/ZSeven-W/openpencil", spdx = "MIT", stars = 7403 }
+artcraft = { repo = "https://github.com/storytold/artcraft", spdx = "Apache-2.0", stars = 42682 }
+taste_skill = { repo = "https://github.com/Leonxlnx/taste-skill", spdx = "MIT", stars = 123009 }
+impeccable = { repo = "https://github.com/pbakaus/impeccable", spdx = "Apache-2.0", stars = 118934 }
+ui_ux_pro_max_skill = { repo = "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill", spdx = "MIT", stars = 155914 }
+hallmark = { repo = "https://github.com/Nutlope/hallmark", spdx = "MIT", stars = 62908 }
+awesome_claude_design = { repo = "https://github.com/VoltAgent/awesome-claude-design", spdx = "MIT", stars = 4732 }
+diagram_design = { repo = "https://github.com/cathrynlavery/diagram-design", spdx = "MIT", stars = 75414 }
+archify = { repo = "https://github.com/tt-a1i/archify", spdx = "Apache-2.0", stars = 101423 }
+likec4 = { repo = "https://github.com/likec4/likec4", spdx = "MIT", stars = 6188 }

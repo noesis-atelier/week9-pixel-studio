@@ -1,7 +1,7 @@
 {
   "title": "Week 9 Study Home",
   "p5Version": "2.3.4",
-  "nodeVersion": "v26.13.0",
+  "nodeVersion": "v26.13.1",
   "guide": "/Week-9-Project-Studio.html",
   "editor": "https://editor.p5js.org/",
   "initialProject": "/workspace/my-project/index.html",
