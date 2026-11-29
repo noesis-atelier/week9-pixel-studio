@@ -29,6 +29,5 @@ jobs:
       contents: read
     uses: noesis-atelier/.github/.github/workflows/_tier0-security-gate.yml@47fbe9ea1dc410a6363593bcb2da78bbd0e83adc # v2026-11-29
     with:
-      gitleaks-version: "8.30.1"
       zizmor-version: "1.33.1"
       trivy-version: "v0.76.2"
