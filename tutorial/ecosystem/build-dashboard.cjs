@@ -26,5 +26,6 @@ const data={version:1,
  'Watch the complete minute at least three times. Write timestamped observations.',
  'Record iterations and observations in the class spreadsheet. Explain partner roles in your blog; include references and tested code / fullscreen / blog links.',
  'Complete the separate sound reading / viewing task. Keep this visual piece silent.']}};
-fs.writeFileSync(path.join(__dirname,'dashboard-data.json'),JSON.stringify(data,null,2)+'\n');
+function writeIfChanged(file,content){const next=Buffer.isBuffer(content)?content:Buffer.from(content,'utf8');try{if(fs.readFileSync(file).equals(next))return false;}catch(e){if(e.code!=='ENOENT')throw e;}fs.writeFileSync(file,next);return true;}
+writeIfChanged(path.join(__dirname,'dashboard-data.json'),JSON.stringify(data,null,2)+'\n');
 console.log('Dashboard: '+data.stages.length+' stages, '+data.foundations.length+' foundations, '+data.repos.length+' reference sources.');

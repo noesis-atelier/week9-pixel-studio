@@ -11,8 +11,9 @@ data.lineMeanings=require('../data/short-line-meanings.cjs');
 if(clean.some((s,i)=>s.actions.length!==focus[i].length))throw Error('Action focus must preserve all 47 action positions.');
 data.stages.forEach((s,i)=>s.actions.forEach((a,j)=>a.focusTarget=focus[i][j]));
 data.stages.forEach((s,i)=>{s.roadmap={...roadmap[i],learnFirst:roadmap[i].learnFirst.map(id=>({id,title:lessons.find(lesson=>lesson.id===id).title}))};});
-fs.writeFileSync(path.join(__dirname,'course-data.json'),JSON.stringify(data,null,2));
-fs.copyFileSync(path.join(root,'project-core.cjs'),path.join(__dirname,'course-core.js'));
+function writeIfChanged(file,content){const next=Buffer.isBuffer(content)?content:Buffer.from(content,'utf8');try{if(fs.readFileSync(file).equals(next))return false;}catch(e){if(e.code!=='ENOENT')throw e;}fs.writeFileSync(file,next);return true;}
+writeIfChanged(path.join(__dirname,'course-data.json'),JSON.stringify(data,null,2));
+writeIfChanged(path.join(__dirname,'course-core.js'),fs.readFileSync(path.join(root,'project-core.cjs')));
 console.log('Built clean course: '+clean.length+' stages, '+clean.reduce((n,s)=>n+s.actions.length,0)+' small actions; source generator copied unchanged.');
 
 require('./build-dashboard.cjs');
