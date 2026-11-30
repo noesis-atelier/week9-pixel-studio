@@ -1,0 +1,21 @@
+repos:
+  - repo: local
+    hooks:
+      - id: npm-test
+        name: npm test
+        entry: npm test
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: zizmor
+        name: zizmor offline workflow audit
+        entry: zizmor --strict-collection --offline .github/workflows/
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: gitleaks
+        name: gitleaks dir scan
+        entry: gitleaks dir --redact --no-banner .
+        language: system
+        pass_filenames: false
+        always_run: true

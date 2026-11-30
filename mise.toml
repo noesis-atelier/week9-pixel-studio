@@ -1,0 +1,6 @@
+[tools]
+node = "26"
+just = "1.59"
+prek = "0.5"
+gitleaks = "8.30"
+zizmor = "1.33"
