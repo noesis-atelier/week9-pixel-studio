@@ -1,0 +1,5 @@
+setupAgentStartupPolicy: wait-for-setup
+
+scripts:
+  setup: prek install && npm test
+  archive: if [ -f .git ]; then rm -rf dist tutorial/workspace tutorial/backups .runtime; fi
