@@ -1,6 +1,6 @@
 # Week 9 · Pixel Studio
 
-**[Open the interactive dashboard](https://seathatflowsinourveins.github.io/week9-pixel-studio/)**
+**[Open the interactive dashboard](https://noesis-atelier.github.io/week9-pixel-studio/)**
 
 A dark, illustrated p5.js studio for someone starting from zero. Follow one small step, read one line in plain words, and try the code in the real p5 editor beside the guide.
 
@@ -13,15 +13,15 @@ A dark, illustrated p5.js studio for someone starting from zero. Follow one smal
 3. Press **Next step** to focus the relevant code line. You can still choose any line yourself. Change one thing in p5, Run, and notice what changes.
 4. Use **Open p5 & save ↗** to sign in and save in a full p5 tab. Keep that sketch URL in **Sign in & keep your edits**. Record observations in your own words.
 
-Try the [pixel-address step](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-3): with tile size 16, select **(16, 16)** and follow address 20544 through read → fill → rectangle. Later stages show original, target and current color; at 30 seconds and 50% strength, the transformation amount is 0.25. Guide steps and illustration controls keep the official p5 editor open.
+Try the [pixel-address step](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-3): with tile size 16, select **(16, 16)** and follow address 20544 through read → fill → rectangle. Later stages show original, target and current color; at 30 seconds and 50% strength, the transformation amount is 0.25. Guide steps and illustration controls keep the official p5 editor open.
 
-**Journey** shows all seven stages. **Foundations** contains 20 lessons. **References** identifies the libraries and design references. The [loop lesson](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/loops.html?mode=row&view=editor) compares reading one color before the loops with reading a color for every tile. These diagrams explain the supplied guide code.
+**Journey** shows all seven stages. **Foundations** contains 20 lessons. **References** identifies the libraries and design references. The [loop lesson](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/loops.html?mode=row&view=editor) compares reading one color before the loops with reading a color for every tile. These diagrams explain the supplied guide code.
 
 Open **Finish** to record your concept, partner roles, iterations, full-minute viewing notes and submission links. The desk starts blank and saves in this browser. Download process notes as Markdown or iteration/viewing rows as CSV. Its self-checks are your own record; the desk does not verify links or submit the assignment.
 
 Desktop uses the guide and p5 side by side. Small screens stack the panes. The supplied window-and-plant image is a practice asset, not a required assignment template. The final creative concept, source and observations are yours.
 
-Open **[Group study inside the dashboard](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/?panel=group-study)** from the header, home card or References, at any phase. Follow all 32 nonblank source lines, move through the intended minute, and select a pixel to connect RGBA addresses, average brightness, HSB hue and circle diameter. Close returns to the same phase and code; reopening remembers the group line and time for this page session, paused. The [standalone companion](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/group-study.html) remains available. The model uses our practice image; Samuel’s original stays credited and linked. A clock note explains the reference source’s p5 2.3.4 timing issue and gives a correction for a separate revision.
+Open **[Group study inside the dashboard](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/?panel=group-study)** from the header, home card or References, at any phase. Follow all 32 nonblank source lines, move through the intended minute, and select a pixel to connect RGBA addresses, average brightness, HSB hue and circle diameter. Close returns to the same phase and code; reopening remembers the group line and time for this page session, paused. The [standalone companion](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/group-study.html) remains available. The model uses our practice image; Samuel’s original stays credited and linked. A clock note explains the reference source’s p5 2.3.4 timing issue and gives a correction for a separate revision.
 
 ## Continue on another device
 
