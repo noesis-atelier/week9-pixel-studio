@@ -1,26 +1,26 @@
 # The complete learning manifest
 
-Open the [dashboard](https://seathatflowsinourveins.github.io/week9-pixel-studio/). Read → try → notice → next. These are learning stages; completion is marked only by the learner.
+Open the [dashboard](https://noesis-atelier.github.io/week9-pixel-studio/). Read → try → notice → next. These are learning stages; completion is marked only by the learner.
 
 ## Seven stages · 47 small actions
 
 | Order | Stage | Actions | Mechanism |
 | --- | --- | --- | --- |
-| 1 | [Show one image](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-1) | 9 | Image → canvas |
-| 2 | [Make a mosaic](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-2) | 7 | Square → row → grid |
-| 3 | [Find a pixel’s four numbers](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-3) | 6 | Position → RGBA |
-| 4 | [Choose what keeps its color](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-4) | 6 | Position test → color |
-| 5 | [Shape one minute](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-5) | 6 | Seconds → progress |
-| 6 | [Replay and present](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-6) | 6 | Replay → resize |
-| 7 | [Refine and document together](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-7) | 7 | Test → observe → share |
+| 1 | [Show one image](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-1) | 9 | Image → canvas |
+| 2 | [Make a mosaic](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-2) | 7 | Square → row → grid |
+| 3 | [Find a pixel’s four numbers](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-3) | 6 | Position → RGBA |
+| 4 | [Choose what keeps its color](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-4) | 6 | Position test → color |
+| 5 | [Shape one minute](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-5) | 6 | Seconds → progress |
+| 6 | [Replay and present](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-6) | 6 | Replay → resize |
+| 7 | [Refine and document together](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-7) | 7 | Test → observe → share |
 
-Before the Stage 2 mosaic, use the [row → grid loop lesson](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/loops.html?mode=row&view=editor). Each click highlights the next operation and illustrates the squares drawn so far. The normal p5 Run draws the full loop immediately. Its sampling comparison shows one color read before the loops beside a new color read for each tile inside the loops.
+Before the Stage 2 mosaic, use the [row → grid loop lesson](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/loops.html?mode=row&view=editor). Each click highlights the next operation and illustrates the squares drawn so far. The normal p5 Run draws the full loop immediately. Its sampling comparison shows one color read before the loops beside a new color read for each tile inside the loops.
 
 ## Follow the mechanism
 
 From Stage 2, **Follow one pixel** connects the supplied source image to its RGBA addresses, channel values and selected rectangle in the real p5 illustration. Click the source, use its arrow keys, enter coordinates or move to the previous/next sample. Coordinates snap to the current sampling grid.
 
-In [Stage 3](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-3), set tile 16 and select **(16, 16)**: `4 × (16 + 16 × 320) = 20544`. The next three addresses hold green, blue and alpha. Stage 4 adds original/target/current color; Stage 5 separates elapsed progress from strength, so `30 / 60 × 0.5 = 0.25`.
+In [Stage 3](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-3), set tile 16 and select **(16, 16)**: `4 × (16 + 16 × 320) = 20544`. The next three addresses hold green, blue and alpha. Stage 4 adds original/target/current color; Stage 5 separates elapsed progress from strength, so `30 / 60 × 0.5 = 0.25`.
 
 Changing steps focuses a relevant line by its role in the code, including when the color rule changes. Manual line selection remains available. These controls explain the supplied code and retain the official p5 editor beside the guide.
 
@@ -46,36 +46,36 @@ Stage 1’s continuation opens the loop lesson. Row → grid stays in that lesso
 
 ### 01 · Drawing and code
 
-1. [Meet your drawing machine](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#00-start)
-2. [Read code and name values](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#01-language)
-3. [Place shapes and control drawing order](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#02-coordinates)
-4. [Understand setup draw and motion](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#03-animation)
-5. [React to the mouse and make decisions](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#04-decisions)
-6. [Reuse a rule with functions](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#05-functions)
-7. [Convert one range into another](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#06-mapping)
-8. [Repeat instructions across a grid](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#07-loops)
-9. [Store lists and related information](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#08-collections)
-10. [Use color to direct attention](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#09-color)
+1. [Meet your drawing machine](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#00-start)
+2. [Read code and name values](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#01-language)
+3. [Place shapes and control drawing order](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#02-coordinates)
+4. [Understand setup draw and motion](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#03-animation)
+5. [React to the mouse and make decisions](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#04-decisions)
+6. [Reuse a rule with functions](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#05-functions)
+7. [Convert one range into another](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#06-mapping)
+8. [Repeat instructions across a grid](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#07-loops)
+9. [Store lists and related information](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#08-collections)
+10. [Use color to direct attention](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#09-color)
 
 ### 02 · Pixels and this project
 
-11. [Open an image: a file becomes material](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#10-image)
-12. [Sample an image: turn detail into a mosaic](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#11-sampling)
-13. [Read RGBA: four numbers make one pixel](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#12-rgba)
-14. [Transform a drawing without damaging its source](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#13-mirror)
-15. [A real minute: turn elapsed time into a color journey](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#14-time)
-16. [Your one-minute alternative reality](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#15-project)
+11. [Open an image: a file becomes material](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#10-image)
+12. [Sample an image: turn detail into a mosaic](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#11-sampling)
+13. [Read RGBA: four numbers make one pixel](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#12-rgba)
+14. [Transform a drawing without damaging its source](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#13-mirror)
+15. [A real minute: turn elapsed time into a color journey](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#14-time)
+16. [Your one-minute alternative reality](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#15-project)
 
 ### 03 · Optional media and debugging
 
-17. [Optional: draw time with a slit scan](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#16-slit)
-18. [Optional: sample a live camera in the editor](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#17-camera)
-19. [Optional: use your own silent video file](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#18-video)
-20. [Practice: find the first error and repair one thing](https://seathatflowsinourveins.github.io/week9-pixel-studio/Week-9-Project-Studio.html#19-debug)
+17. [Optional: draw time with a slit scan](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#16-slit)
+18. [Optional: sample a live camera in the editor](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#17-camera)
+19. [Optional: use your own silent video file](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#18-video)
+20. [Practice: find the first error and repair one thing](https://noesis-atelier.github.io/week9-pixel-studio/Week-9-Project-Studio.html#19-debug)
 
 ## Assignment finish check
 
-Open **Finish** in the [dashboard](https://seathatflowsinourveins.github.io/week9-pixel-studio/) or beside [Stage 7](https://seathatflowsinourveins.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-7). Its blank desk has space for concept and partner roles, iteration results, timestamped full-minute viewings, submission links and the following self-checks. Enter what you actually made and watched.
+Open **Finish** in the [dashboard](https://noesis-atelier.github.io/week9-pixel-studio/) or beside [Stage 7](https://noesis-atelier.github.io/week9-pixel-studio/ecosystem/learn.html?view=editor#stage-7). Its blank desk has space for concept and partner roles, iteration results, timestamped full-minute viewings, submission links and the following self-checks. Enter what you actually made and watched.
 
 - Work with your partner on a pixel-level image or video alternative reality.
 - Make a silent piece that changes over one minute. Use color to guide attention.
