@@ -15,7 +15,7 @@ test('browser bundle fingerprint ignores source order and line endings but inclu
  assert.notEqual(bundleFingerprint(records.map(record=>({...record,name:'renamed-'+record.name}))),version);
 });
 test('static export contains all stages and resolves assets below a project URL',async t=>{
- const {buildPages}=require('./build-pages.cjs'),temp=await fs.mkdtemp(path.join(os.tmpdir(),'pixel-pages-test-'));
+ const {buildPages}=require('./build-pages.cjs'),temp=await fs.mkdtemp(path.join(await fs.realpath(os.tmpdir()),'pixel-pages-test-'));
  t.after(async()=>{const resolved=await fs.realpath(temp),parent=await fs.realpath(os.tmpdir());assert.equal(path.dirname(resolved).toLowerCase(),parent.toLowerCase());assert(path.basename(resolved).startsWith('pixel-pages-test-'));await fs.rm(resolved,{recursive:true,force:true});});
  const out=path.join(temp,'dist'),manifest=await buildPages({destination:out}),names=new Set(manifest.files.map(f=>f.path));
  assert.match(manifest.version,/^[a-f0-9]{16}$/);
