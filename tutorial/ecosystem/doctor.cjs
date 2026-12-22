@@ -1,5 +1,5 @@
 'use strict';
-const fs=require('node:fs/promises'),path=require('node:path'),crypto=require('node:crypto');
+const fs=require('node:fs/promises'),path=require('node:path'),crypto=require('node:crypto'),{verifyProgressBackingVolume}=require('./progress-store.cjs');
 const PIN='bb8b82b97fcbcd5bb2d5475d1b6a3904f3ab4ed01b821134fd8f1e7710fce559';
 async function inspect(root=path.resolve(__dirname,'..')){
  const checks=[],add=(name,ok,detail)=>checks.push({name,ok,detail});
@@ -17,6 +17,7 @@ async function inspect(root=path.resolve(__dirname,'..')){
   const folder='workspace/stage-'+String(n).padStart(2,'0');
   try{const code=(await read(folder+'/sketch.js')).toString('utf8');new Function(code);await read(folder+'/index.html');await read(folder+'/sample.png');add('Stage '+n+' reference',true,'Files exist and JavaScript parses; this is not a browser rendering test.');}catch(e){add('Stage '+n+' reference',false,e.message);}
  }
+ try{const vol=await verifyProgressBackingVolume(realRoot);add('Progress store backing volume',vol.ok,vol.detail);}catch(e){add('Progress store backing volume',false,e.message);}
  return {ok:checks.every(c=>c.ok),node:process.version,p5:'2.3.4',checks};
 }
 if(require.main===module)inspect().then(result=>{console.log(JSON.stringify(result,null,2));if(!result.ok)process.exitCode=1;}).catch(e=>{console.error(e.message);process.exitCode=1;});

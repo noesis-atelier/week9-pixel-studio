@@ -52,5 +52,5 @@ test('doctor verifies current pinned assets and reference syntax without claimin
  require('./build.cjs').setupWorkspace({base:tutorialRoot});
  const nextStudyMap=await fs.readFile(studyMapPath).catch(()=>null);
  if(priorStudyMap&&(!nextStudyMap||!priorStudyMap.equals(nextStudyMap)))await fs.writeFile(studyMapPath,priorStudyMap);
- const result=await inspect(tutorialRoot);assert.equal(result.ok,true,JSON.stringify(result.checks.filter(x=>!x.ok)));assert.equal(result.p5,'2.3.4');assert(result.checks.some(x=>x.name==='Pinned p5 bytes'&&x.ok));assert.equal(result.checks.filter(x=>/^Stage \d reference/.test(x.name)).length,7);assert(result.checks.some(x=>/not a browser rendering test/i.test(x.detail)));
+ const result=await inspect(tutorialRoot);assert.equal(result.ok,true,JSON.stringify(result.checks.filter(x=>!x.ok)));assert.equal(result.p5,'2.3.4');assert(result.checks.some(x=>x.name==='Pinned p5 bytes'&&x.ok));assert(result.checks.some(x=>x.name==='Progress store backing volume'&&x.ok));assert.equal(result.checks.filter(x=>/^Stage \d reference/.test(x.name)).length,7);assert(result.checks.some(x=>/not a browser rendering test/i.test(x.detail)));
 });
